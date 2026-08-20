@@ -54,20 +54,60 @@ I enjoy turning ideas into practical projects and continuously improving my prob
 * ⚙️ Intelligent Automation
 
 ---
-
 ## 📌 Featured Projects
 
-### 🤖 Gesture-Controlled Robot
+### 🤖 Gesture-Controlled Robotic Vehicle
 
-Developing a gesture-controlled robotic system combining hardware, sensors, embedded control, and software.
+Developing a four-wheel gesture-controlled robotic vehicle using ESP32, motion sensing, wireless communication, and obstacle avoidance.
 
-### 🛡️ AI-Driven Cybersecurity
+**Technologies:** C++ • ESP32 • MPU6050 • PlatformIO • Robotics
 
-Exploring AI-based approaches for anomaly detection, threat detection, and intelligent security systems.
+[View Project](https://github.com/Hisham-Walid/gesture-controlled-robotic-vehicle)
 
-### 👁️ Computer Vision
+---
 
-Building computer-vision solutions for real-world detection and inspection problems.
+### 🦾 Robotic Arm for PCB Welding & Soldering
+
+Developing a robotic arm for automated PCB soldering and welding tasks.
+
+The system uses multi-axis motor control, kinematics, and sequential automation logic to achieve accurate and repeatable movement.
+
+**Technologies:** Robotics • C/C++ • Motor Control • Kinematics • Automation
+
+**Status:** 🚧 Under Development
+
+---
+
+### 🔍 Intelligent Metal Detector System
+
+Developing an ATmega32A-based portable metal detector using dual-coil sensing and analog signal-processing circuits.
+
+The system combines embedded software with amplifier and filter circuitry for reliable metal detection.
+
+**Technologies:** ATmega32A • Embedded C • Sensors • Analog Electronics • PCB Design
+
+**Status:** 🚧 Under Development
+
+---
+### 🐞 BugBridge – AI-Powered Bug Triage Assistant
+
+**Co-Leader** of a team developing an AI-powered software bug triage and developer handoff system as part of the AI in Applications training program.
+
+**My Contributions:**
+* Co-led the project team and supported project coordination and integration
+* Improved bug-report quality rules
+* Improved severity classification guidelines
+* Added evaluation test cases
+* Performed system testing and validation
+* Contributed through Git branches and pull requests
+* Helped validate the integrated application before deployment
+
+**Technologies:** AI • Software Engineering • Testing • Git • GitHub
+
+
+> Repository is currently private.
+
+---
 
 > More projects and documentation coming soon.
 

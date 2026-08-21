@@ -1,122 +1,159 @@
 # Hi, I'm Hisham Walid 👋
 
-### AI Student | Python • AI/ML • Robotics • Cybersecurity
+### AI Student | AI/ML • Robotics • Computer Vision • Cybersecurity
 
-I'm a third-year Artificial Intelligence student passionate about building intelligent systems and solving real-world problems using AI, software, robotics, and cybersecurity.
+I'm a third-year **Artificial Intelligence student** passionate about building intelligent systems and solving real-world problems through AI, software, robotics, and embedded systems.
 
-I enjoy turning ideas into practical projects and continuously improving my problem-solving and engineering skills.
+I enjoy turning ideas into practical projects and continuously developing my skills in **AI/ML, robotics, computer vision, software engineering, and intelligent automation**.
 
 ---
 
 ## 🚀 About Me
 
 * 🎓 Third-year Artificial Intelligence student
-* 🤖 Interested in Artificial Intelligence, Machine Learning, and Robotics
-* 🔐 Interested in Cybersecurity and intelligent security systems
-* 🐍 Focused on developing strong Python and problem-solving skills
-* 🧠 Interested in building AI solutions for real-world problems
-* 🔧 Enjoy working on projects that combine software, AI, and hardware
-* 📚 Always learning and experimenting with new technologies
+* 🧠 Interested in Artificial Intelligence and Machine Learning
+* 🤖 Building robotics and intelligent automation projects
+* 👁️ Interested in Computer Vision and intelligent perception systems
+* 🔐 Exploring Cybersecurity and intelligent security systems
+* 🐍 Focused on Python, C++, and problem-solving
+* ⚙️ Interested in combining AI, software, electronics, and hardware
+* 📚 Continuously learning and experimenting with new technologies
 
 ---
 
 ## 🛠️ Technologies & Tools
 
-### Programming
+### 💻 Programming Languages
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
 
-### AI & Data
+### 🧠 AI & Machine Learning
 
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge)
-![Artificial Intelligence](https://img.shields.io/badge/Artificial%20Intelligence-412991?style=for-the-badge)
-![Computer Vision](https://img.shields.io/badge/Computer%20Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge\&logo=pytorch\&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge\&logo=tensorflow\&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge\&logo=opencv\&logoColor=white)
 
-### Development Tools
+### 🌐 Backend & Databases
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
+
+### 🤖 Robotics & Embedded Systems
+
+![ROS2](https://img.shields.io/badge/ROS2-22314E?style=for-the-badge\&logo=ros\&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge\&logo=espressif\&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge\&logo=arduino\&logoColor=white)
+
+### 🧰 Development Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)
 
 ---
 
 ## 🎯 Areas of Interest
 
-* 🤖 Artificial Intelligence
-* 🧠 Machine Learning
-* 🦾 Robotics
-* 🔐 Cybersecurity
+* 🧠 Artificial Intelligence & Machine Learning
+* 🤖 Robotics
 * 👁️ Computer Vision
+* 🔐 Cybersecurity
 * 📊 Data Science
 * ⚙️ Intelligent Automation
+* 🔌 Embedded Systems
+* 🌐 AI-Powered Software Applications
 
 ---
-## 📌 Featured Projects
 
-### 🤖 Gesture-Controlled Robotic Vehicle
+# 📌 Featured Projects
 
-Developing a four-wheel gesture-controlled robotic vehicle using ESP32, motion sensing, wireless communication, and obstacle avoidance.
+## 🤖 Gesture-Controlled Robotic Vehicle
 
-**Technologies:** C++ • ESP32 • MPU6050 • PlatformIO • Robotics
+Developing a **four-wheel gesture-controlled robotic vehicle** using ESP32, motion sensing, wireless communication, and obstacle detection.
+
+The project focuses on translating hand movements into real-time vehicle commands while integrating environmental sensing for safer autonomous behavior.
+
+**Technologies:** C++ • ESP32 • Motion Sensing • PlatformIO • Robotics • Sensors
+
+**Status:** 🚧 Under Development
 
 [View Project](https://github.com/Hisham-Walid/gesture-controlled-robotic-vehicle)
 
 ---
 
-### 🦾 Robotic Arm for PCB Welding & Soldering
+## 🦾 Robotic Arm for PCB Soldering
 
-Developing a robotic arm for automated PCB soldering and welding tasks.
+Developing an automated **3-axis robotic arm** for PCB soldering applications.
 
-The system uses multi-axis motor control, kinematics, and sequential automation logic to achieve accurate and repeatable movement.
+The system uses NEMA stepper motors, DRV8825 and TB6600 motor drivers, an Arduino Uno, and a CNC Shield to achieve coordinated multi-axis movement.
 
-**Technologies:** Robotics • C/C++ • Motor Control • Kinematics • Automation
+Development includes individual motor testing, integrated three-axis control, motion calibration, and preparation for automated soldering sequences.
 
-**Status:** 🚧 Under Development
-
----
-
-### 🔍 Intelligent Metal Detector System
-
-Developing an ATmega32A-based portable metal detector using dual-coil sensing and analog signal-processing circuits.
-
-The system combines embedded software with amplifier and filter circuitry for reliable metal detection.
-
-**Technologies:** ATmega32A • Embedded C • Sensors • Analog Electronics • PCB Design
+**Technologies:** Arduino • C/C++ • Stepper Motors • Motor Control • Robotics • Automation
 
 **Status:** 🚧 Under Development
 
+[View Project](https://github.com/Hisham-Walid/robotic-arm-pcb-soldering)
+
 ---
-### 🐞 BugBridge – AI-Powered Bug Triage Assistant
 
-**Co-Leader** of a team developing an AI-powered software bug triage and developer handoff system as part of the AI in Applications training program.
+## 🔍 Intelligent Metal Detector
 
-**My Contributions:**
-* Co-led the project team and supported project coordination and integration
+Developing a portable **ESP32-based intelligent metal detection system** combining analog signal processing, embedded control, and digital signal analysis.
+
+The project is planned to include digital filtering, automatic calibration, signal-strength analysis, detection feedback, and wireless monitoring.
+
+Future development will explore collecting metal-response data and investigating intelligent signal classification.
+
+**Technologies:** ESP32 • Embedded C/C++ • Signal Processing • Analog Electronics • PCB Design
+
+**Status:** 🚧 Early Development
+
+[View Project](https://github.com/Hisham-Walid/intelligent-metal-detector)
+
+---
+
+## 🐞 BugBridge — AI-Powered Bug Triage Assistant
+
+**Co-Leader** of a team developing an AI-powered software bug triage and developer handoff system as part of the **AI in Applications Certified Training 2026**.
+
+### My Contributions
+
+* Co-led the project team and contributed to development, testing, and integration
 * Improved bug-report quality rules
 * Improved severity classification guidelines
 * Added evaluation test cases
-* Performed system testing and validation
-* Contributed through Git branches and pull requests
+* Validated **37 automated tests**
+* Tested frontend and backend functionality
+* Verified the **Gemini → Groq** AI fallback pipeline
+* Performed UI and integration testing
+* Worked with Git branches, commits, pull requests, and team code reviews
 * Helped validate the integrated application before deployment
 
-**Technologies:** AI • Software Engineering • Testing • Git • GitHub
+**Technologies:** AI/LLMs • Python • Software Engineering • Testing • Git • GitHub
 
-
-> Repository is currently private.
-
----
-
-> More projects and documentation coming soon.
+> 🔒 Repository is currently private.
 
 ---
 
+## 📈 Currently Developing
+
+* 🤖 Gesture-controlled robotic vehicle with obstacle detection
+* 🦾 Automated PCB soldering robotic arm
+* 🔍 ESP32-based intelligent metal detector
+* 🧠 Stronger AI/ML and Computer Vision skills
+* 🐍 Python and algorithmic problem-solving skills
+
+---
 
 ## 🤝 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Hisham%20Walid-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hisham-sabry-b52386343/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Hisham%20Walid-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/hisham-sabry-b52386343/)
 
 ---
 
